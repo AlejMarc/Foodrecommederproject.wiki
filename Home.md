@@ -29,3 +29,7 @@ Programming Language: Python
 Machine Learning Frameworks: TensorFlow, PyTorch
 
 Natural Language Processing: BERT (Bidirectional Encoder Representations from Transformers)
+User Manual
+About the Developers
+Upcoming Updates
+Future developments
