@@ -10,11 +10,11 @@ Obesity rates and associated health issues are on the rise worldwide, emphasizin
 
 Some Unique Features:
 
-Personalized Recommendations: Uses collaborative filtering to generate suggestions tailored to individual user preferences.
+Personalized Recommendations: For The purpose of making the project more unique, the recommendations will have text generated that explain the reasoning behind the chosen food option. Characteristics are asked from the user to take into consideration when looking what foods to suggest to them. Their personal food preferences and restrictions are core factors, but features like budget and time of day will help more personalize the experience.
 
-Health Scoring: Incorporates a custom health scoring system to prioritize nutritionally beneficial foods.
+Health Scoring: Incorporates a custom health scoring system to prioritize nutritionally beneficial foods. This is done as to avoid promoting unhealthy habits. It's one thing to recommend food similar to what the user may like, but the system also needs make sure the food they are recommending have nutritional value. The app aims to help break unhealthy cycles by nudging towards towards small life style changes.
 
-Semantic Similarity Matching: Employs BERT embeddings to ensure that healthier alternatives closely match the user’s taste preferences.
+Food Consumption Analysis: There is an interest we have about using a Graph Neural Network, to help identify the users eating patterns and predict the users interests. An example of this system would be like suggesting movies on Netflix or product recommendations on amazon. The further use for GNN in NLP 
 
 Nutritional Insights: Displays detailed nutritional information for each recommended item.
 
