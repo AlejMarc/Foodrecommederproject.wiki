@@ -36,6 +36,7 @@ Run the app.py file. Then in another terminal window run, curl -X POST http://12
 
 
 About the Developers
+Is a grad student at Loyola Marymount University.
 
 Upcoming Updates:  Adjustments to new direction. The future uses of food data bases to better train our model for better recommendation. Application of Graph Neural Networks to a more refined model.
 
