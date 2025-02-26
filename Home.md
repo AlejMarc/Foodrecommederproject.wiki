@@ -16,7 +16,7 @@ Health Scoring: Incorporates a custom health scoring system to prioritize nutrit
 
 Food Consumption Analysis: There is an interest we have about using a Graph Neural Network, to help identify the users eating patterns and predict the users interests. An example of this system would be like suggesting movies on Netflix or product recommendations on amazon. The further use for GNN in Natural Language Processing (NLP) will help with tasks like text classification or machine translations.
 
-Interactive Feedback Loop: Allows users to provide feedback in app, and adjust recommendations accordingly. Constant refinement through user feedback will improve the system’s accuracy over time.
+Interactive Feedback Loop: Allows users to provide feedback in app, and adjust recommendations accordingly. Constant refinement through user feedback will improve the system’s accuracy over time. It's important to know from a users perspective what works and what doesn't. For recommendations, instant feedback and application can help future predictions be more accurate.   
 
 UI Snapshots:
 
