@@ -32,9 +32,12 @@ Developer tools: Visual Studio Code, Github, Slack
 
 User Manual
 
+Run the app.py file. Then in another terminal window run, curl -X POST http://127.0.0.1:5000/recommend -H "Content-Type: application/json" -d '{"user_input": "WHAT YOU ATE", "allergies": [WRTIE_YOUR_ALLERGY], "preferences": [WRITE YOU PREFERENCE]}'. 
+
+
 About the Developers
 
-Upcoming Updates:  Adjustments to new direction . The future uses of food data bases to better train our model for better recommendation. Application of Graph Neural Networks to a more refined model.
+Upcoming Updates:  Adjustments to new direction. The future uses of food data bases to better train our model for better recommendation. Application of Graph Neural Networks to a more refined model.
 
 Future developments
 The UI implementation of the application and refinement of prediction model.
