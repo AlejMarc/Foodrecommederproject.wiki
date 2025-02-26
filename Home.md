@@ -16,24 +16,25 @@ Health Scoring: Incorporates a custom health scoring system to prioritize nutrit
 
 Food Consumption Analysis: There is an interest we have about using a Graph Neural Network, to help identify the users eating patterns and predict the users interests. An example of this system would be like suggesting movies on Netflix or product recommendations on amazon. The further use for GNN in NLP 
 
-Nutritional Insights: Displays detailed nutritional information for each recommended item.
-
-Interactive Feedback Loop: Allows users to provide feedback, refining the system’s accuracy over time.
+Interactive Feedback Loop: Allows users to provide feedback in app, and adjust recommendations accordingly. Constant refinement through user feedback will improve the system’s accuracy over time.
 
 UI Snapshots:
 
 In the Technology Stack:
 
+Backend: Flask
+
 Programming Language: Python
 
-Machine Learning Frameworks: TensorFlow, PyTorch
+Machine Learning Frameworks: TensorFlow, PyTorch, scikit-learn
 
-Natural Language Processing: BERT (Bidirectional Encoder Representations from Transformers)
+Developer tools: Visual Studio Code, Github, Slack
 
 User Manual
 
 About the Developers
 
-Upcoming Updates
+Upcoming Updates:  Adjustments to new direction . The future uses of food data bases to better train our model for better recommendation. Application of Graph Neural Networks to a more refined model.
 
 Future developments
+The UI implementation of the application and refinement of prediction model.
