@@ -21,6 +21,9 @@ OpenAI: OpenAI is being tested for recommendation analysis. For recommendations 
 UI Snapshots:
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/pp2img1.png)
 
+User Input Prompt:
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/pp2img4.png)
+
 
 In the Technology Stack:
 
