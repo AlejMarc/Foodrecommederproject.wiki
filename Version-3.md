@@ -19,7 +19,7 @@ Interactive Feedback Loop: Allows users to provide feedback in app, and adjust r
 OpenAI: OpenAI is being tested for recommendation analysis. For recommendations made by the program from the local user data base, they are pair with an OpenAI explanation of the nutritional benefits of the recommendation. OpenAI is also being tested as a way to generate a response with out the use of a data base.
 
 UI Snapshots:
-
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/pp2img1.png)
 ![Example Image](https://raw.githubusercontent.com/<AlejMarc>/<Foodrecommederproject>/main/pp2img1.png)
 
 In the Technology Stack:
