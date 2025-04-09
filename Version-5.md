@@ -18,6 +18,8 @@ Interactive Feedback Loop: Allows users to provide feedback in app, and adjust r
 
 OpenAI: OpenAI is being tested for recommendation generation and analysis. Recommendations made by the program are from the local user data and an OpenAI explanation of the nutritional benefits of the recommendation. The prompt used in OpenAI for these recommendations use a person's food history logged onto a database and filters to form the most detail and accurate prompt to use in Open AI. Responses will need further testing for accuracy and reliability.  
 
+NutritionIX API: I am using the NutritionIX API to get accurate nutrition stats for the food recommendation. It's usually used for logging foods eaten by the user in other apps. In this instance, will be using the API and NuritionIX database to return info for the recommendations made by the application. NuritionIX is trusted by and used in other diet tracking applications for it's accuracy, making it a reliable tool to lean on for use in this project. The API can take a text description of a meal and return precise nutritional information, which works very well with how our app operates.
+
 UI Snapshots:
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/metrics1.png)
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/metrics2.png)
@@ -37,7 +39,7 @@ Backend: Flask
 
 Programming Language: Python
 
-Tools: Replit Agent, Streamlit
+Tools: Replit Agent, Streamlit, NuritionIX API
 
 Developer tools: Visual Studio Code, Github, Slack
 
