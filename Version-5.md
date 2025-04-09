@@ -24,12 +24,11 @@ UI Snapshots:
 
 User Input Prompt:
 
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/pp2img4.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/result3.png)
 
 OpenAI Analysis:
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/results2.png)
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/results1.png)
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/result3.png)
 
 
 In the Technology Stack:
