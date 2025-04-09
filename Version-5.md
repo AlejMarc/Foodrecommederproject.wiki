@@ -20,6 +20,7 @@ OpenAI: OpenAI is being tested for recommendation generation and analysis. Recom
 
 UI Snapshots:
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/metrics1.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/metrics2.png)
 
 User Input Prompt:
 
