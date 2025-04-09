@@ -28,7 +28,7 @@ User Input Prompt:
 
 OpenAI Analysis:
 
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/pp2img5.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/results1.png)
 
 
 In the Technology Stack:
