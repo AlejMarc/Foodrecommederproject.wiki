@@ -19,7 +19,7 @@ Interactive Feedback Loop: Allows users to provide feedback in app, and adjust r
 OpenAI: OpenAI is being tested for recommendation generation and analysis. Recommendations made by the program are from the local user data and an OpenAI explanation of the nutritional benefits of the recommendation. The prompt used in OpenAI for these recommendations use a person's food history logged onto a database and filters to form the most detail and accurate prompt to use in Open AI. Responses will need further testing for accuracy and reliability.  
 
 UI Snapshots:
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/pp2img1.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/metrics1.png)
 
 User Input Prompt:
 
