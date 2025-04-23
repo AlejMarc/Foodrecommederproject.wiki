@@ -26,9 +26,9 @@ Landing Page:
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/UI423.png)
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/UI2423.png)
 
-User Input Prompt:
+Mobile version:
 
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/result3.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshot/UI4423.png)
 
 Recommendation and Analysis:
 
