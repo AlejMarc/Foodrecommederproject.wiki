@@ -43,7 +43,7 @@ Backend: Flask
 
 Programming Language: Python
 
-Tools: Replit Agent, Streamlit, NuritionIX API
+Tools: Replit Agent, Streamlit, NuritionIX API, Spoonacular API
 
 Developer tools: Visual Studio Code, Github, Slack
 
