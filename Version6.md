@@ -31,7 +31,9 @@ User Input Prompt:
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/result3.png)
 
 Recommendation and Analysis:
+
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/UI9423.png)
+
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/UI10423.png)
 
 
