@@ -28,7 +28,7 @@ Landing Page:
 
 Mobile version:
 
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshot/UI4423.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshot/UI3423.png)
 
 Recommendation and Analysis:
 
