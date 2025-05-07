@@ -27,13 +27,13 @@ NutritionIX API: I am using the NutritionIX API to get accurate nutrition stats 
 Spoonacular API: Another Tool I'll be using to verify the information given to me by the open model. Similar to the use of nutritionIX, I will be using Spoonacular to provide verified information for the recipe recommendation. For recipes, I'm looking not to just including nutrition stats for recipes, but also cook time and list of ingredients. Spoonacular is a trusted resource for integrate rich food, recipe, and nutrition data into various different applications. It provides over 2,600 ingredients with detailed nutrition data, price information, cooking tips, health insights, substitutions, and unit conversions.
 ## UI Snapshots
 Welcome Page:
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/welcomepage.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/Welcomepage.png)
 Food history Page:
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/foodhistory.png)
 Metrics Page:
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/metricspage.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/metricpage.png)
 Preferences Page:
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/preferencespage.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/preferencepage.png)
 Choice Page:
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/choicepage.png)
 
