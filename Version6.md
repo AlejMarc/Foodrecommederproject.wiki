@@ -120,6 +120,7 @@ Click the Generate Recommendation button to proceed to the result page.
 
 6. Result Page
 On the Result Page, you will find your personalized food recommendation along with detailed information about the suggested item or recipe.
+
 Details Provided:
 Name of the food or recipe
 Nutritional information
