@@ -33,7 +33,7 @@ Food history Page:
 Metrics Page:
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/metricpage.png)
 Preferences Page:
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/preferencepage.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/preferncepage.png)
 Choice Page:
 ![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/choicepage.png)
 
