@@ -39,9 +39,9 @@ Choice Page:
 
 Recommendation and Analysis:
 
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/UI9423.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/reciperesults1.png)
 
-![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/UI10423.png)
+![UI](https://github.com/AlejMarc/Foodrecommederproject/blob/main/screenshots/reciperesults2.png)
 
 
 In the Technology Stack:
