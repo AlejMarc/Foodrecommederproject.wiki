@@ -54,7 +54,7 @@ Tools: Replit, NuritionIX API, Spoonacular API
 
 Developer tools: Visual Studio Code, Github, Slack
 
-User Manual
+##User Manual
 
 Run the app.py file. Then in another terminal window run for example, $ curl -X POST http://127.0.0.1:5000/recommend -H "Content-Type: application/json" -d '{ "user_input": "I had a cheeseburger and fries", "allergies": ["dairy"], "preferences": ["vegan", "low-carb"] }'
 
