@@ -55,8 +55,71 @@ Tools: Replit, NuritionIX API, Spoonacular API
 Developer tools: Visual Studio Code, Github, Slack
 
 ## User Manual
+Tasty Tracker User Manual
+Welcome to Tasty Tracker, your personalized food recommendation application! This guide will walk you through each step of using the app to ensure you have a seamless and enjoyable experience.
+Table of Contents
+Welcome Page
+Food History Page
+Metrics Page
+Preferences Page
+Recommendation Page
+Result Page
 
-Run the app.py file. Then in another terminal window run for example, $ curl -X POST http://127.0.0.1:5000/recommend -H "Content-Type: application/json" -d '{ "user_input": "I had a cheeseburger and fries", "allergies": ["dairy"], "preferences": ["vegan", "low-carb"] }'
+1. Welcome Page
+When you first open TastyTacker, you will land on the Welcome Page. Here, you will find an overview of the app and the components required for personalized recommendations. Read through this section carefully to understand what information you’ll need to provide in the subsequent steps.
+Components Needed:
+Food history
+Physical metrics
+Dietary preferences and restrictions
+Once you are ready, proceed to the next page by clicking Next.
+
+2. Food History Page
+On the Food History Page, you will be asked to input your recent food history. This helps the app understand your eating habits and tailor recommendations accordingly.
+Steps:
+Enter your food history in the provided text box.
+Once you’ve completed entering your data, press Command + Enter to save your text changes.
+Click the Next button to move to the following page.
+
+3. Metrics Page
+The Metrics Page is where you input your physical metrics. This information is essential for generating recommendations that match your nutritional and bodinal needs.
+Fields to Complete:
+Weight
+Height
+Sex
+Age
+Activity level
+Steps:
+Fill in all the fields with accurate information.
+Click Next to proceed.
+
+4. Preferences Page
+On the Preferences Page, you can customize your recommendations by specifying dietary restrictions and preferences.
+Options to Include:
+Allergies (e.g., nuts, gluten, dairy)
+Preferred cuisines (e.g., Italian, Indian, vegetarian)
+Steps:
+Enter any dietary restrictions or preferred cuisines in the input field.
+Click Next to move to the final page.
+
+5. Recommendation Page
+The Recommendation Page allows you to choose the type of recommendation you want to receive.
+Options:
+Food Item: Get a specific food suggestion.
+Recipe Option: Receive a recipe for a dish.
+Steps:
+Select your preferred option.
+Click the Generate Recommendation button to proceed to the result page.
+
+6. Result Page
+On the Result Page, you will find your personalized food recommendation along with detailed information about the suggested item or recipe.
+Details Provided:
+Name of the food or recipe
+Nutritional information
+Recipe steps (if applicable)
+Enjoy exploring new culinary options tailored just for you!
+
+Thank you for using Tasty Tracker! 
+
 
 About the Developers: Is a grad student at Loyola Marymount University.
 
